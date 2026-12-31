@@ -14,9 +14,9 @@
 
 镉（`Cadmium` | ![#bd182a](https://via.placeholder.com/12/bd182a/000000?text=+) `#bd182a`）所指代的有色元素以战斗能力出名
 
-### 砪（Em）
+### 鉧（Em）
 
-砪（`Emeri` | ![#2caa03](https://via.placeholder.com/12/2caa03/000000?text=+) `#2caa03`）所指代的有色元素以治疗能力出名
+鉧（`Emeri` | ![#2caa03](https://via.placeholder.com/12/2caa03/000000?text=+) `#2caa03`）所指代的有色元素以治疗能力出名
 
 ### 铟（In）
 
@@ -24,13 +24,13 @@
 
 ## 异常元素
 
-### 普茵（Pg）
+### 溥（Pg）
 
-普茵（`Pugneum` | ![#8745d5](https://via.placeholder.com/12/8745d5/000000?text=+) `#8745d5`）是一种能让生命体拥有自愈能力和强烈战斗欲望的极端异常元素，自然界不存在任何已知元素与其光谱相似，“Pugneum”一名取自第一位发现身体含有此类有色元素的生物体的名字。
+溥（`Pugneum` | ![#8745d5](https://via.placeholder.com/12/8745d5/000000?text=+) `#8745d5`）是一种能让生命体拥有自愈能力和强烈战斗欲望的极端异常元素，自然界不存在任何已知元素与其光谱相似，“Pugneum”一名取自第一位发现身体含有此类有色元素的生物体的名字。
 
-### 蜡（Pf）
+### 镴（Pf）
 
-蜡（`Paraffinium` | ![#959595](https://via.placeholder.com/12/959595/000000?text=+) `#959595`）所指代的有色元素拥有对几乎所有有色金属都互相有适应性。
+镴（`Paraffinium` | ![#959595](https://via.placeholder.com/12/959595/000000?text=+) `#959595`）所指代的有色元素拥有对几乎所有有色金属都互相有适应性。
 
 ### 釢（Aro）
 
